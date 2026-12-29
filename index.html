@@ -96,7 +96,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid currentColor; outline
 /* ボタン（炭火色はここと固定バーだけに使う） */
 .actions { display: flex; flex-direction: column; gap: var(--space-2); }
 .button { display: flex; align-items: center; justify-content: center; min-height: 56px; padding: var(--space-1) var(--space-3); border: 1px solid; border-radius: var(--radius); font-weight: 500; letter-spacing: .08em; text-decoration: none; white-space: nowrap; transition: background-color .2s, color .2s; }
-.button-primary { background: var(--color-accent); border-color: var(--color-accent); color: #fff; }
+.button-primary { background: var(--color-accent); border-color: var(--color-accent); color: var(--color-base); }
 .section-dark .button-primary:focus-visible, .hero .button-primary:focus-visible, .call-bar:focus-visible { outline-color: var(--color-paper); }
 .section-light .button-primary:focus-visible, .section-tint .button-primary:focus-visible { outline-color: var(--color-base); }
 .button-secondary { border-color: currentColor; }
@@ -208,7 +208,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid currentColor; outline
 .footer-credit { margin-top: var(--space-4); font-size: var(--size-note); }
 
 /* スマホの固定バー */
-.call-bar { position: fixed; inset: auto 0 0; z-index: 10; display: flex; align-items: center; justify-content: center; min-height: calc(56px + env(safe-area-inset-bottom)); padding-bottom: env(safe-area-inset-bottom); background: var(--color-accent); color: #fff; font-weight: 500; letter-spacing: .16em; text-decoration: none; transform: translateY(100%); visibility: hidden; transition: transform .3s ease, visibility .3s; }
+.call-bar { position: fixed; inset: auto 0 0; z-index: 10; display: flex; align-items: center; justify-content: center; min-height: calc(56px + env(safe-area-inset-bottom)); padding-bottom: env(safe-area-inset-bottom); background: var(--color-accent); color: var(--color-base); font-weight: 500; letter-spacing: .16em; text-decoration: none; transform: translateY(100%); visibility: hidden; transition: transform .3s ease, visibility .3s; }
 .call-bar:focus-visible { outline-offset: -8px; }
 .call-bar.is-visible { transform: none; visibility: visible; }
 @media (max-width: 767px) {
