@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>とりこと舎｜南丹市日吉町の農家民宿</title>
+<meta name="description" content="京都府南丹市日吉町の農家民宿、とりこと舎。山羊とニワトリのいる里山の古民家に、1日1組・4名まで泊まれます。囲炉裏と掘りごたつ、ジビエを含む里山料理の宿です。ご予約は電話090-3715-1082かメールでどうぞ。">
+<meta name="format-detection" content="telephone=no">
+<meta name="theme-color" content="#171d4b">
+<meta property="og:title" content="とりこと舎｜南丹市日吉町の農家民宿">
+<meta property="og:description" content="日吉の里山、囲炉裏の火はひと組のために。山羊とニワトリのいる古民家の、1日1組・定員4名の宿です。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1461353604973-1ed4a86c08ba?q=80&amp;w=1200&amp;h=630&amp;auto=format&amp;fit=crop">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='4' fill='%23171d4b'/%3E%3Ctext x='32' y='46' font-size='40' text-anchor='middle' fill='%23f6f7fb' font-family='serif'%3Eと%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500&amp;family=Zen+Antique+Soft&amp;display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "とりこと舎",
+  "address": {
+    "@type": "PostalAddress",
+    "postalCode": "629-0331",
+    "addressRegion": "京都府",
+    "addressLocality": "南丹市",
+    "streetAddress": "日吉町生畑向垣内16-2"
+  },
+  "telephone": "090-3715-1082",
+  "email": "toricotoya@kcn.jp"
+}
+</script>
+<style>
+/* 色・文字・余白の一元管理（現行サイトの濃紺・染め抜きの白・炭火の橙） */
+:root {
+  --color-base: #171d4b;
+  --color-paper: #f6f7fb;
+  --color-tint: #dadfee;
+  --color-accent: #e58a3c;
+  --line-dark: rgba(23, 29, 75, .3);
+  --line-light: rgba(246, 247, 251, .34);
+  --track-down: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2740%27%20height%3D%2796%27%20viewBox%3D%270%200%2040%2096%27%3E%3Cg%20fill%3D%27none%27%20stroke%3D%27%23171d4b%27%20stroke-width%3D%272.4%27%20stroke-linecap%3D%27round%27%3E%3Cpath%20transform%3D%27translate%2810%2020%29%20rotate%2896%29%27%20d%3D%27M-6%200H15M0%200L11%20-8M0%200L11%208%27/%3E%3Cpath%20transform%3D%27translate%2830%2068%29%20rotate%2884%29%27%20d%3D%27M-6%200H15M0%200L11%20-8M0%200L11%208%27/%3E%3C/g%3E%3C/svg%3E");
+  --track-right: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2796%27%20height%3D%2740%27%20viewBox%3D%270%200%2096%2040%27%3E%3Cg%20fill%3D%27none%27%20stroke%3D%27%23171d4b%27%20stroke-width%3D%272.4%27%20stroke-linecap%3D%27round%27%3E%3Cpath%20transform%3D%27translate%2820%2010%29%20rotate%286%29%27%20d%3D%27M-6%200H15M0%200L11%20-8M0%200L11%208%27/%3E%3Cpath%20transform%3D%27translate%2868%2030%29%20rotate%28-6%29%27%20d%3D%27M-6%200H15M0%200L11%20-8M0%200L11%208%27/%3E%3C/g%3E%3C/svg%3E");
+  --font-heading: "Zen Antique Soft", "Hiragino Mincho ProN", "Yu Mincho", serif;
+  --font-body: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", sans-serif;
+  --size-name: min(68px, 17.6vw);
+  --size-catch: min(26px, 6.6vw);
+  --size-price: min(48px, 12vw);
+  --size-l: 28px;
+  --size-s: 24px;
+  --size-body: 16px;
+  --size-note: 12px;
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 40px;
+  --space-5: 64px;
+  --space-6: 96px;
+  --space-7: 120px;
+  --section: 96px;
+  --gutter: 20px;
+  --radius: 2px;
+  --photo-tone: saturate(.8) contrast(1.05);
+}
+@media (min-width: 768px) {
+  :root { --size-name: 15vw; --size-catch: 32px; --size-price: 72px; --size-l: 40px; --section: 120px; --gutter: 40px; }
+}
+@media (min-width: 1024px) {
+  :root { --size-name: min(11.5vw, 21svh); --size-catch: min(40px, 5.4svh); --size-price: 80px; }
+}
+
+/* 基本 */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--color-paper); color: var(--color-base); font: 400 var(--size-body)/1.8 var(--font-body); overflow-wrap: anywhere; }
+h1, h2, h3, p, dl, dd, ol { margin: 0; padding: 0; }
+h1, h2, h3 { font-family: var(--font-heading); font-weight: 400; line-height: 1.4; letter-spacing: .08em; }
+h3 { font-size: var(--size-s); }
+p { text-wrap: pretty; }
+img, iframe { display: block; border: 0; }
+img { width: 100%; height: auto; object-fit: cover; filter: var(--photo-tone); background: #c6cde2; }
+a { color: inherit; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+a:focus-visible, button:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+.container { width: 100%; max-width: 1100px; margin-inline: auto; padding-inline: var(--gutter); }
+.section { padding-block: var(--section); }
+.section-light { background: var(--color-paper); }
+.section-tint { background: var(--color-tint); }
+.section-dark { background: var(--color-base); color: var(--color-paper); }
+.phrase { display: inline-block; }
+.section-head { margin-bottom: var(--space-5); }
+.sublabel { font: 500 var(--size-note)/1.4 var(--font-body); letter-spacing: .32em; margin-bottom: var(--space-2); }
+.section-title { font-size: var(--size-l); }
+
+/* ボタン（炭火色はここと固定バーだけに使う） */
+.actions { display: flex; flex-direction: column; gap: var(--space-2); }
+.button { display: flex; align-items: center; justify-content: center; min-height: 56px; padding: var(--space-1) var(--space-3); border: 1px solid; border-radius: var(--radius); font-weight: 500; letter-spacing: .08em; text-decoration: none; white-space: nowrap; transition: background-color .2s, color .2s; }
+.button-primary { background: var(--color-accent); border-color: var(--color-accent); color: #fff; }
+.section-dark .button-primary:focus-visible, .hero .button-primary:focus-visible, .call-bar:focus-visible { outline-color: var(--color-paper); }
+.section-light .button-primary:focus-visible, .section-tint .button-primary:focus-visible { outline-color: var(--color-base); }
+.button-secondary { border-color: currentColor; }
+@media (hover: hover) {
+  .button-primary:hover { background: #d47a2c; }
+  .button-secondary:hover { background: var(--color-paper); color: var(--color-base); }
+  .section-light .button-secondary:hover, .section-tint .button-secondary:hover { background: var(--color-base); color: var(--color-paper); }
+}
+
+/* ヘッダー */
+.site-header { position: absolute; inset: 0 0 auto; z-index: 2; color: var(--color-paper); padding-top: env(safe-area-inset-top); }
+.site-header .container { display: flex; align-items: center; justify-content: space-between; min-height: 64px; max-width: none; }
+.header-name { font: 400 var(--size-body)/1.4 var(--font-heading); letter-spacing: .08em; }
+.header-call { display: inline-flex; align-items: center; min-height: 44px; }
+
+/* 炭火色のボタンには、紺の文字を載せる */
+.button-primary, .call-bar { color: var(--color-base); }
+.bird { display: block; fill: none; stroke: currentColor; stroke-width: 20; stroke-linecap: round; stroke-linejoin: round; }
+
+/* ファーストビュー（里山の昼から、紺の夜へ） */
+.hero { position: relative; height: 100vh; height: 100svh; min-height: 560px; overflow: hidden; background: var(--color-base); color: var(--color-paper); }
+.hero-photo { position: absolute; inset: 0 0 43%; overflow: hidden; }
+.hero-photo img { height: 100%; object-position: 79% 50%; transform-origin: 70% 60%; animation: slow-zoom 20s ease-out forwards; }
+.hero-photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, #171d4b, rgba(23,29,75,.5) 22%, rgba(23,29,75,0) 46%), linear-gradient(180deg, rgba(23,29,75,.78), rgba(23,29,75,0) 26%); }
+@keyframes slow-zoom { to { transform: scale(1.08); } }
+.hero-inner { position: relative; z-index: 1; height: 100%; max-width: none; display: flex; flex-direction: column; justify-content: flex-end; padding-bottom: calc(var(--space-3) + env(safe-area-inset-bottom)); }
+.hero-title { line-height: 1.1; letter-spacing: 0; }
+.hero-title .bird { width: 72px; height: auto; margin-bottom: var(--space-1); }
+.hero-name { display: block; font-size: var(--size-name); margin-left: -.04em; white-space: nowrap; }
+.hero-catch { font: 400 var(--size-catch)/1.4 var(--font-heading); letter-spacing: .02em; margin-top: var(--space-2); }
+.hero-sub { margin-block: var(--space-1) var(--space-3); }
+
+/* 選ばれる理由（小鳥の足あとが、三つの理由をたどる） */
+.reason-walk { position: relative; padding-left: 64px; }
+.reason-walk::before { content: ""; position: absolute; left: 0; top: 0; bottom: 88px; width: 40px; background: var(--track-down) 0 0 / 40px 96px repeat-y; }
+.reason-walk .bird { position: absolute; left: -8px; bottom: 0; width: 80px; height: auto; }
+.reason-list { display: grid; gap: var(--space-5); padding-bottom: 120px; }
+.reason-number { font: 400 var(--size-s)/1 var(--font-heading); padding-bottom: var(--space-2); margin-bottom: var(--space-2); border-bottom: 1px solid var(--line-dark); }
+.reason-item h3 { margin-bottom: var(--space-2); letter-spacing: .02em; }
+
+/* 宿と料理 */
+.inn { padding-top: 0; }
+.inn-fire img { aspect-ratio: 1 / 1; object-position: 62% 50%; }
+.inn-body { padding-top: var(--space-5); }
+.inn-grid { display: grid; gap: var(--space-5); }
+.inn-meal img { aspect-ratio: 4 / 3; }
+.inn-list > div { border-top: 1px solid var(--line-light); padding-block: var(--space-3); }
+.inn-list > div:last-child { border-bottom: 1px solid var(--line-light); }
+.inn-list dt { font: 400 var(--size-s)/1.4 var(--font-heading); letter-spacing: .02em; margin-bottom: var(--space-1); }
+
+/* 体験 */
+.work-list { display: grid; gap: var(--space-5); }
+.work-item img { aspect-ratio: 4 / 3; }
+.work-item:nth-child(2) img { aspect-ratio: 4 / 5; object-position: 60% 40%; }
+.work-item:nth-child(2) { width: 80%; margin-left: auto; }
+.work-item h3 { margin-block: var(--space-3) var(--space-1); letter-spacing: .02em; }
+
+/* 宿泊案内 */
+.stay-price { border-top: 1px solid var(--line-light); padding-block: var(--space-4) var(--space-3); }
+.stay-price dt { margin-bottom: var(--space-2); }
+.stay-price dd { font: 400 var(--size-price)/1.3 var(--font-heading); letter-spacing: 0; margin-left: -.03em; }
+.stay-price .stay-note { font: 400 var(--size-body)/1.8 var(--font-body); margin: var(--space-2) 0 0; }
+.stay-people { margin-bottom: var(--space-5); border-bottom: 1px solid var(--line-light); }
+.stay-people > div { display: flex; justify-content: space-between; align-items: baseline; border-top: 1px solid var(--line-light); padding-block: var(--space-2); }
+.stay-people dd { font: 400 var(--size-s)/1.4 var(--font-heading); }
+.stay-list { display: grid; gap: var(--space-4); margin-bottom: var(--space-5); }
+.stay-list dd { font: 400 var(--size-s)/1.5 var(--font-heading); letter-spacing: .02em; margin-top: var(--space-1); }
+
+/* 宿について */
+.host-grid { display: grid; gap: var(--space-5); }
+.host-mark { background: var(--color-base); color: var(--color-paper); padding: var(--space-5) var(--space-4); }
+.host-mark .bird { width: 100%; max-width: 320px; height: auto; margin-inline: auto; }
+.host-facts { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-3); margin-bottom: var(--space-4); }
+.host-facts > div { border-top: 1px solid var(--line-dark); padding-top: var(--space-2); }
+.host-facts dd { font: 400 var(--size-s)/1.5 var(--font-heading); letter-spacing: .04em; }
+
+/* 最終CTA（星空の下で、もう一度） */
+.closing { position: relative; overflow: hidden; background: var(--color-base); color: var(--color-paper); }
+.closing-photo { position: absolute; inset: 0; }
+.closing-photo img { height: 100%; object-position: 70% 50%; }
+.closing-photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(23,29,75,.96), rgba(23,29,75,.6) 60%, rgba(23,29,75,.1)); }
+.closing-body { position: relative; z-index: 1; padding-block: 240px var(--section); }
+.closing-title { font-size: min(32px, 8vw); letter-spacing: .02em; }
+.closing-text { margin-block: var(--space-2) var(--space-4); }
+
+/* アクセス */
+.access-grid { display: grid; gap: var(--space-4); }
+.access-info > div { padding-block: var(--space-2); border-top: 1px solid var(--line-dark); }
+.access-info > div:last-child { border-bottom: 1px solid var(--line-dark); }
+.access-info dt { font-weight: 500; }
+.access-info a, .footer-info a { display: inline-flex; align-items: center; min-height: 44px; }
+.map { width: 100%; height: 400px; background: #c6cde2; border-radius: var(--radius); }
+
+/* よくある質問 */
+.faq-list { border-top: 1px solid var(--line-dark); }
+.faq-item { border-bottom: 1px solid var(--line-dark); }
+.faq-question { width: 100%; min-height: 72px; padding: var(--space-3) 0; border: 0; background: none; color: inherit; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: var(--space-2); font: 500 16px/1.6 var(--font-body); letter-spacing: .02em; text-align: left; }
+.faq-mark { position: relative; flex: 0 0 16px; height: 16px; }
+.faq-mark::before, .faq-mark::after { content: ""; position: absolute; top: 7px; left: 0; width: 16px; height: 1px; background: currentColor; transition: transform .2s; }
+.faq-question[aria-expanded="false"] .faq-mark::after { transform: rotate(90deg); }
+.faq-answer { padding: 0 var(--space-4) var(--space-3) 0; }
+.faq-answer[hidden] { display: none; }
+
+/* フッター */
+.site-footer { background: var(--color-base); color: var(--color-paper); padding-block: var(--space-5) var(--space-4); border-top: 1px solid var(--line-light); }
+.footer-name { font: 400 var(--size-s)/1.4 var(--font-heading); letter-spacing: .08em; margin-bottom: var(--space-2); }
+.footer-info { font-style: normal; }
+.footer-about { margin-top: var(--space-3); }
+.footer-credit { margin-top: var(--space-4); font-size: var(--size-note); }
+
+/* スマホの固定バー */
+.call-bar { position: fixed; inset: auto 0 0; z-index: 10; display: flex; align-items: center; justify-content: center; min-height: calc(56px + env(safe-area-inset-bottom)); padding-bottom: env(safe-area-inset-bottom); background: var(--color-accent); color: #fff; font-weight: 500; letter-spacing: .16em; text-decoration: none; transform: translateY(100%); visibility: hidden; transition: transform .3s ease, visibility .3s; }
+.call-bar:focus-visible { outline-offset: -8px; }
+.call-bar.is-visible { transform: none; visibility: visible; }
+@media (max-width: 767px) {
+  body { padding-bottom: calc(56px + env(safe-area-inset-bottom)); background: var(--color-base); }
+}
+
+/* フェードイン（JavaScriptが動くときだけ） */
+.js .fade { opacity: 0; transform: translateY(16px); transition: opacity .6s ease, transform .6s ease; }
+.js .fade.is-shown { opacity: 1; transform: none; }
+
+/* 背の低いスマホ */
+@media (max-width: 767px) and (max-height: 740px) {
+  .hero-inner { padding-bottom: var(--space-2); }
+  .hero .button { min-height: 48px; }
+  .hero .actions { gap: var(--space-1); }
+  .hero-title .bird { width: 56px; }
+  .hero-catch { margin-top: var(--space-1); }
+  .hero-sub { margin-block: 0 var(--space-2); }
+}
+
+/* タブレット以上 */
+@media (min-width: 768px) {
+  .call-bar { display: none; }
+  .actions { flex-direction: row; flex-wrap: wrap; }
+  .button { min-width: 264px; }
+  .site-header .container { min-height: 80px; }
+  .hero-photo { bottom: 27%; }
+  .hero-photo::after { background: linear-gradient(0deg, #171d4b, rgba(23,29,75,.5) 24%, rgba(23,29,75,0) 52%), linear-gradient(180deg, rgba(23,29,75,.72), rgba(23,29,75,0) 22%); }
+  .hero-inner { padding-bottom: var(--space-4); }
+  .hero-title .bird { width: 112px; margin-bottom: 0; }
+  .reason-walk { padding: 104px 0 0; }
+  .reason-walk::before { top: 24px; right: 136px; bottom: auto; width: auto; height: 40px; background: var(--track-right) 0 0 / 96px 40px repeat-x; }
+  .reason-walk .bird { left: auto; right: 0; top: 0; bottom: auto; width: 112px; }
+  .reason-list { grid-template-columns: repeat(3, 1fr); gap: var(--space-4); padding-bottom: 0; }
+  .inn-fire img { aspect-ratio: 2 / 1; object-position: 50% 60%; }
+  .work-list { grid-template-columns: 1fr 1fr 1fr; gap: var(--space-3); align-items: start; }
+  .work-item img, .work-item:nth-child(2) img { aspect-ratio: 3 / 4; }
+  .work-item:nth-child(2) { width: auto; margin-top: var(--space-5); }
+  .work-item:nth-child(3) { margin-top: var(--space-7); }
+  .stay-list { grid-template-columns: 1fr 1fr; }
+  .stay-people { display: grid; grid-template-columns: repeat(4, 1fr); }
+  .stay-people > div { display: block; padding-block: var(--space-3); }
+  .stay-price dd { white-space: nowrap; }
+  .map { height: 480px; }
+  .faq-question { font-size: 20px; }
+  .closing-title { font-size: min(56px, 5vw); }
+  .closing-photo img { object-position: 50% 60%; }
+}
+@media (min-width: 1024px) {
+  .hero-photo img { object-position: 50% 92%; }
+  .inn-grid { grid-template-columns: 7fr 5fr; align-items: center; }
+  .host-grid { grid-template-columns: 5fr 7fr; align-items: center; }
+  .access-grid { grid-template-columns: 5fr 7fr; }
+  .faq .container { display: grid; grid-template-columns: 5fr 7fr; gap: var(--space-4); }
+  .faq .section-title { font-size: 32px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .js .fade { opacity: 1; transform: none; }
+}
+</style>
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<!-- ヘッダー -->
+<header class="site-header">
+  <div class="container">
+    <span class="header-name">とりこと舎</span>
+    <a class="header-call" href="tel:09037151082">電話する</a>
+  </div>
+</header>
+
+<main>
+
+  <!-- ファーストビュー -->
+  <section class="hero" id="top">
+    <div class="hero-photo"><img src="https://images.unsplash.com/photo-1461353604973-1ed4a86c08ba?q=80&amp;w=1920&amp;h=1080&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1461353604973-1ed4a86c08ba?q=80&amp;w=800&amp;h=450&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1461353604973-1ed4a86c08ba?q=80&amp;w=1920&amp;h=1080&amp;auto=format&amp;fit=crop 1920w" sizes="(min-width: 1024px) 100vw, 178vh" width="1920" height="1080" loading="eager" fetchpriority="high" alt="雲のかかる山を背に、緑の斜面で草を食む白い山羊と黒い山羊" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1579962568247-4ecd0fd78217?q=80&amp;w=1920&amp;h=1080&amp;auto=format&amp;fit=crop'"></div>
+    <div class="container hero-inner">
+      <h1 class="hero-title"><svg class="bird" viewBox="28 42 344 218" aria-hidden="true"><path d="M203 98H60Q50 98 53 110C64 158 104 196 165 196Q216 194 250 160"/><circle cx="250" cy="110" r="49"/><path d="M252 104V122M302 107H352M132 148Q156 141 182 157M156 197L124 238M166 200L210 242"/></svg><span class="hero-name">とりこと舎</span></h1>
+      <p class="hero-catch"><span class="phrase">日吉の里山、</span><span class="phrase">囲炉裏の火は</span><span class="phrase">ひと組のために。</span></p>
+      <p class="hero-sub"><span class="phrase">山羊とニワトリのいる、</span><span class="phrase">古民家の農家民宿。</span><br><span class="phrase">京都府南丹市日吉町、</span><span class="phrase">1日1組・定員4名。</span></p>
+      <div class="actions">
+          <a class="button button-primary" href="tel:09037151082">電話で予約・問い合わせる</a>
+          <a class="button button-secondary" href="mailto:toricotoya@kcn.jp?subject=%E5%AE%BF%E6%B3%8A%E3%81%AE%E4%BA%88%E7%B4%84%E3%83%BB%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6">メールで予約・問い合わせる</a>
+        </div>
+    </div>
+  </section>
+
+  <!-- 選ばれる理由 -->
+  <section class="section section-light reason" id="reason">
+    <div class="container">
+      <div class="section-head fade">
+        <p class="sublabel" lang="en">REASON</p>
+        <h2 class="section-title"><span class="phrase">足あとをたどると、</span><span class="phrase">里山の宿に着く。</span></h2>
+      </div>
+      <div class="reason-walk">
+        <div class="reason-list">
+          <article class="reason-item fade">
+            <p class="reason-number" aria-hidden="true">01</p>
+            <h3><span class="phrase">1日1組。</span><span class="phrase">4名まで。</span></h3>
+            <p>ほかのお客さんと一緒になる夜はありません。古民家の時間を、ひと組でお使いください。</p>
+          </article>
+          <article class="reason-item fade">
+            <p class="reason-number" aria-hidden="true">02</p>
+            <h3><span class="phrase">火のそばで、</span><span class="phrase">里山を食べる。</span></h3>
+            <p>囲炉裏と掘りごたつのある宿です。食卓には、ジビエを含む里山料理が並びます。</p>
+          </article>
+          <article class="reason-item fade">
+            <p class="reason-number" aria-hidden="true">03</p>
+            <h3><span class="phrase">先に起きるのは、</span><span class="phrase">ニワトリ。</span></h3>
+            <p>庭先に、山羊とニワトリがいます。日吉町の里山の暮らしに、そのまま混ざる宿です。</p>
+          </article>
+        </div>
+        <svg class="bird" viewBox="28 42 344 218" aria-hidden="true"><path d="M203 98H60Q50 98 53 110C64 158 104 196 165 196Q216 194 250 160"/><circle cx="250" cy="110" r="49"/><path d="M252 104V122M302 107H352M132 148Q156 141 182 157M156 197L124 238M166 200L210 242"/></svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- 宿と料理の紹介 -->
+  <section class="section section-dark inn" id="inn">
+    <div class="inn-fire"><img src="https://images.unsplash.com/photo-1551918485-dbb70d17a383?q=80&amp;w=1800&amp;h=1200&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1551918485-dbb70d17a383?q=80&amp;w=800&amp;h=533&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1551918485-dbb70d17a383?q=80&amp;w=1800&amp;h=1200&amp;auto=format&amp;fit=crop 1800w" sizes="(min-width: 768px) 100vw, 150vw" width="1800" height="1200" loading="lazy" decoding="async" alt="黒い炭の間から、橙色の炎が細く立ちのぼる様子" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1417901110083-1ce8f8934bb8?q=80&amp;w=1800&amp;h=1200&amp;auto=format&amp;fit=crop'"></div>
+    <div class="container inn-body">
+      <div class="section-head fade">
+        <p class="sublabel" lang="en">HOUSE AND MEALS</p>
+        <h2 class="section-title"><span class="phrase">火を囲めば、</span><span class="phrase">夕食が長くなる。</span></h2>
+      </div>
+      <div class="inn-grid">
+        <div class="inn-meal fade"><img src="https://images.unsplash.com/photo-1516684732162-798a0062be99?q=80&amp;w=1200&amp;h=900&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1516684732162-798a0062be99?q=80&amp;w=800&amp;h=600&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1516684732162-798a0062be99?q=80&amp;w=1200&amp;h=900&amp;auto=format&amp;fit=crop 1200w" sizes="(min-width: 1024px) 590px, 100vw" width="1200" height="900" loading="lazy" decoding="async" alt="黒い椀に盛った炊きたての白飯と、漆の椀の味噌汁" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1551918485-dbb70d17a383?q=80&amp;w=1200&amp;h=900&amp;auto=format&amp;fit=crop'"></div>
+        <dl class="inn-list fade">
+          <div><dt>囲炉裏</dt><dd>炭の火を、みんなで囲みます。</dd></div>
+          <div><dt>掘りごたつ</dt><dd>足を下ろして、暖まってください。</dd></div>
+          <div><dt>里山料理</dt><dd>里の恵みに、ジビエを添えて出します。</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- 体験 -->
+  <section class="section section-light work" id="experience">
+    <div class="container">
+      <div class="section-head fade">
+        <p class="sublabel" lang="en">EXPERIENCE</p>
+        <h2 class="section-title"><span class="phrase">泊まった人から、</span><span class="phrase">里の働き手になる。</span></h2>
+      </div>
+      <div class="work-list">
+        <article class="work-item fade">
+          <img src="https://images.unsplash.com/photo-1573170414047-aaea899af389?q=80&amp;w=1000&amp;h=1333&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1573170414047-aaea899af389?q=80&amp;w=800&amp;h=1066&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1573170414047-aaea899af389?q=80&amp;w=1000&amp;h=1333&amp;auto=format&amp;fit=crop 1000w" sizes="(min-width: 768px) 33vw, 100vw" width="1000" height="1333" loading="lazy" decoding="async" alt="夕暮れの空の下、水を張った田に並ぶ早苗" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1417901110083-1ce8f8934bb8?q=80&amp;w=1000&amp;h=1333&amp;auto=format&amp;fit=crop'">
+          <h3>農作業体験</h3>
+          <p>里の田畑の仕事に、手を貸してください。</p>
+        </article>
+        <article class="work-item fade">
+          <img src="https://images.unsplash.com/photo-1579962568247-4ecd0fd78217?q=80&amp;w=1000&amp;h=1333&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1579962568247-4ecd0fd78217?q=80&amp;w=800&amp;h=1066&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1579962568247-4ecd0fd78217?q=80&amp;w=1000&amp;h=1333&amp;auto=format&amp;fit=crop 1000w" sizes="(min-width: 768px) 33vw, 80vw" width="1000" height="1333" loading="lazy" decoding="async" alt="木漏れ日の中をこちらへ歩いてくる白い山羊" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1461353604973-1ed4a86c08ba?q=80&amp;w=1000&amp;h=1333&amp;auto=format&amp;fit=crop'">
+          <h3>家畜の世話</h3>
+          <p>山羊とニワトリの世話をします。</p>
+        </article>
+        <article class="work-item fade">
+          <img src="https://images.unsplash.com/photo-1417901110083-1ce8f8934bb8?q=80&amp;w=1000&amp;h=1333&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1417901110083-1ce8f8934bb8?q=80&amp;w=800&amp;h=1066&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1417901110083-1ce8f8934bb8?q=80&amp;w=1000&amp;h=1333&amp;auto=format&amp;fit=crop 1000w" sizes="(min-width: 768px) 33vw, 100vw" width="1000" height="1333" loading="lazy" decoding="async" alt="断面をこちらに向けて積み上げた薪" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1551918485-dbb70d17a383?q=80&amp;w=1000&amp;h=1333&amp;auto=format&amp;fit=crop'">
+          <h3>炭焼き体験</h3>
+          <p>宿の火のもとになる、炭を焼きます。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 宿泊案内 -->
+  <section class="section section-dark stay" id="stay">
+    <div class="container">
+      <div class="section-head fade">
+        <p class="sublabel" lang="en">STAY</p>
+        <h2 class="section-title"><span class="phrase">ひと晩を、</span><span class="phrase">ひと組に。</span></h2>
+      </div>
+      <dl class="stay-price fade">
+        <dt>1泊2食（お1人・税込）</dt>
+        <dd><span class="phrase">9,900円〜</span><span class="phrase">16,170円</span></dd>
+        <dd class="stay-note"><span class="phrase">人数で変わります。</span><span class="phrase">ハイシーズン、休日前、</span><span class="phrase">冬期は加算があります。</span></dd>
+      </dl>
+      <dl class="stay-people fade">
+        <div><dt>4人</dt><dd>9,900円</dd></div>
+        <div><dt>3人</dt><dd>11,770円</dd></div>
+        <div><dt>2人</dt><dd>12,870円</dd></div>
+        <div><dt>1人</dt><dd>16,170円</dd></div>
+      </dl>
+      <dl class="stay-list fade">
+        <div><dt>受け入れ</dt><dd>1日1組限定<br>定員4名</dd></div>
+        <div><dt>定休日</dt><dd><span class="phrase">毎週木曜日</span><span class="phrase">（祝日を除く）</span><br>年末年始</dd></div>
+      </dl>
+      <div class="actions">
+          <a class="button button-primary" href="tel:09037151082">電話で予約・問い合わせる</a>
+          <a class="button button-secondary" href="mailto:toricotoya@kcn.jp?subject=%E5%AE%BF%E6%B3%8A%E3%81%AE%E4%BA%88%E7%B4%84%E3%83%BB%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6">メールで予約・問い合わせる</a>
+        </div>
+    </div>
+  </section>
+
+  <!-- 宿について -->
+  <section class="section section-light host" id="about">
+    <div class="container host-grid">
+      <div class="host-mark fade"><svg class="bird" viewBox="28 42 344 218" aria-hidden="true"><path d="M203 98H60Q50 98 53 110C64 158 104 196 165 196Q216 194 250 160"/><circle cx="250" cy="110" r="49"/><path d="M252 104V122M302 107H352M132 148Q156 141 182 157M156 197L124 238M166 200L210 242"/></svg></div>
+      <div>
+        <div class="section-head fade">
+        <p class="sublabel" lang="en">ABOUT</p>
+        <h2 class="section-title"><span class="phrase">小鳥の印の宿、</span><span class="phrase">2005年から。</span></h2>
+      </div>
+        <dl class="host-facts fade">
+          <div><dt>代表</dt><dd>新嶋 洋</dd></div>
+          <div><dt>開業</dt><dd>2005年</dd></div>
+        </dl>
+        <p class="fade">「とりことや」と読みます。<br>英語ページも設けて、海外からのお客さまも迎えています。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- アクセス -->
+  <section class="section section-tint access" id="access">
+    <div class="container">
+      <div class="section-head fade">
+        <p class="sublabel" lang="en">ACCESS</p>
+        <h2 class="section-title"><span class="phrase">南丹市日吉町、</span><span class="phrase">生畑の里へ。</span></h2>
+      </div>
+      <div class="access-grid">
+        <dl class="access-info fade">
+          <div><dt>所在地</dt><dd>〒629-0331<br><span class="phrase">京都府南丹市日吉町</span><span class="phrase">生畑向垣内16-2</span></dd></div>
+          <div><dt>電話番号</dt><dd><a href="tel:09037151082">090-3715-1082</a></dd></div>
+          <div><dt>メールアドレス</dt><dd><a href="mailto:toricotoya@kcn.jp?subject=%E5%AE%BF%E6%B3%8A%E3%81%AE%E4%BA%88%E7%B4%84%E3%83%BB%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6">toricotoya@kcn.jp</a></dd></div>
+        </dl>
+        <iframe class="map" src="https://maps.google.com/maps?q=%E4%BA%AC%E9%83%BD%E5%BA%9C%E5%8D%97%E4%B8%B9%E5%B8%82%E6%97%A5%E5%90%89%E7%94%BA%E7%94%9F%E7%95%91%E5%90%91%E5%9E%A3%E5%86%8516-2+%E3%81%A8%E3%82%8A%E3%81%93%E3%81%A8%E8%88%8E&amp;output=embed" title="とりこと舎（京都府南丹市日吉町生畑向垣内16-2）の地図" width="640" height="480" loading="lazy"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- よくある質問 -->
+  <section class="section section-light faq" id="faq">
+    <div class="container">
+      <div class="section-head fade">
+        <p class="sublabel" lang="en">FAQ</p>
+        <h2 class="section-title"><span class="phrase">予約の前に、</span><span class="phrase">気になること。</span></h2>
+      </div>
+      <div class="faq-list fade">
+        <div class="faq-item">
+          <h3><button class="faq-question" type="button" aria-expanded="true" aria-controls="faq-1">1日に何組まで泊まれますか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+          <div class="faq-answer" id="faq-1"><p>1組だけです。1日1組限定の宿で、定員は4名までとしています。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-question" type="button" aria-expanded="true" aria-controls="faq-2">料金はいくらですか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+          <div class="faq-answer" id="faq-2"><p>1泊2食で、お1人9,900円〜16,170円です。1組の人数で変わり、時期による加算もあります。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-question" type="button" aria-expanded="true" aria-controls="faq-3">休みの日はいつですか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+          <div class="faq-answer" id="faq-3"><p>毎週木曜日と年末年始です。木曜日でも、祝日にあたる日は休みから除きます。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-question" type="button" aria-expanded="true" aria-controls="faq-4">どんな体験ができますか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+          <div class="faq-answer" id="faq-4"><p>農作業体験、家畜の世話、炭焼き体験があります。田畑と山羊、ニワトリのいる宿だからです。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 最終CTA -->
+  <section class="closing" id="contact">
+    <div class="closing-photo"><img src="https://images.unsplash.com/photo-1551629593-aec3a31a69dd?q=80&amp;w=1800&amp;h=1200&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1551629593-aec3a31a69dd?q=80&amp;w=800&amp;h=533&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1551629593-aec3a31a69dd?q=80&amp;w=1800&amp;h=1200&amp;auto=format&amp;fit=crop 1800w" sizes="(min-width: 768px) 100vw, 260vw" width="1800" height="1200" loading="lazy" decoding="async" alt="田園の地平線の上に広がる、星の多い夜空" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1573170414047-aaea899af389?q=80&amp;w=1800&amp;h=1200&amp;auto=format&amp;fit=crop'"></div>
+    <div class="container closing-body fade">
+      <h2 class="closing-title"><span class="phrase">日吉の里山、</span><span class="phrase">囲炉裏の火は</span><span class="phrase">ひと組のために。</span></h2>
+      <p class="closing-text"><span class="phrase">泊まりたい日と人数を、</span><span class="phrase">電話かメールでお知らせください。</span></p>
+      <div class="actions">
+          <a class="button button-primary" href="tel:09037151082">電話で予約・問い合わせる</a>
+          <a class="button button-secondary" href="mailto:toricotoya@kcn.jp?subject=%E5%AE%BF%E6%B3%8A%E3%81%AE%E4%BA%88%E7%B4%84%E3%83%BB%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6">メールで予約・問い合わせる</a>
+        </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- フッター -->
+<footer class="site-footer">
+  <div class="container">
+    <p class="footer-name">とりこと舎</p>
+    <address class="footer-info">
+      <span class="phrase">〒629-0331&nbsp;</span><span class="phrase">京都府南丹市日吉町</span><span class="phrase">生畑向垣内16-2</span><br>
+      <a href="tel:09037151082">090-3715-1082</a><br>
+      <a href="mailto:toricotoya@kcn.jp?subject=%E5%AE%BF%E6%B3%8A%E3%81%AE%E4%BA%88%E7%B4%84%E3%83%BB%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6">toricotoya@kcn.jp</a>
+    </address>
+    <p class="footer-about">このサイトはとりこと舎の紹介ページです。写真はイメージです。</p>
+    <p class="footer-credit">このページは試作版です。制作：Web制作 沓抜勇斗／ご連絡は yutton421@gmail.com まで</p>
+  </div>
+</footer>
+
+<!-- スマホの固定バー -->
+<a class="call-bar" href="tel:09037151082">電話する</a>
+
+<script>
+(function () {
+  // アコーディオン（JavaScriptが動くときだけ閉じておく）
+  document.querySelectorAll('.faq-question').forEach(function (button) {
+    var answer = document.getElementById(button.getAttribute('aria-controls'));
+    function set(open) { button.setAttribute('aria-expanded', String(open)); answer.hidden = !open; }
+    set(false);
+    button.addEventListener('click', function () { set(button.getAttribute('aria-expanded') !== 'true'); });
+  });
+
+  var bar = document.querySelector('.call-bar');
+  var fades = document.querySelectorAll('.fade');
+  if (!('IntersectionObserver' in window)) {
+    fades.forEach(function (el) { el.classList.add('is-shown'); });
+    bar.classList.add('is-visible');
+    return;
+  }
+
+  // ファーストビューを過ぎたら固定バーを出す
+  new IntersectionObserver(function (entries) {
+    bar.classList.toggle('is-visible', !entries[entries.length - 1].isIntersecting);
+  }).observe(document.querySelector('.hero'));
+
+  // 同時に見えた要素を0.1秒ずつずらして表示する
+  var fader = new IntersectionObserver(function (entries) {
+    entries.filter(function (e) { return e.isIntersecting; }).forEach(function (e, i) {
+      e.target.style.transitionDelay = i * 0.1 + 's';
+      e.target.classList.add('is-shown');
+      fader.unobserve(e.target);
+    });
+  }, { rootMargin: '0px 0px -8% 0px' });
+  fades.forEach(function (el) { fader.observe(el); });
+})();
+</script>
+<script data-goatcounter="https://yutton421.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
